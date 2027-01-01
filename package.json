@@ -46,7 +46,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^10.0.0",
+    "@antfu/eslint-config": "^11.0.0",
     "@cycjimmy/config-lib": "^4.0.0",
     "@jest/globals": "^30.1.2",
     "cross-env": "^10.0.0",
